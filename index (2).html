@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1d3a">
+<title>TNMDPA | Tamil Nadu Mobile Dealers Protection Association</title>
+<style>
+:root{--navy:#081b36;--blue:#123f78;--blue2:#1d5b9e;--gold:#f5c451;--ink:#17243a;--muted:#64748b;--bg:#f3f6fb;--line:#dce5f0;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Tamil",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+header{background:radial-gradient(circle at 85% 15%,#245b98 0,transparent 30%),linear-gradient(125deg,#06152d,#123f78 75%,#0b2b54);color:#fff;padding:22px max(5vw,18px) 48px}
+.top{display:flex;align-items:center;gap:15px;max-width:1180px;margin:auto}.crest{width:62px;height:62px;border:2px solid var(--gold);border-radius:18px;display:grid;place-items:center;font-size:30px;background:#ffffff12;flex:none}
+.brand{min-width:0}.brand h1{font-size:clamp(20px,4vw,34px);line-height:1.18;margin:0;font-weight:950;letter-spacing:.5px;color:#fff;text-shadow:0 2px 12px #0005}.brand .full{font-size:clamp(12px,2vw,16px);font-weight:850;letter-spacing:.4px;margin:5px 0 0;color:#ffe19a}.brand p{margin:2px 0 0;color:#d9e8fb;font-size:13px}.lang{margin-left:auto;border:1px solid #ffffff66;background:#ffffff12;color:#fff;border-radius:999px;padding:9px 13px;font:inherit;cursor:pointer;white-space:nowrap}
+nav{max-width:1180px;margin:22px auto 0;display:flex;flex-wrap:wrap;gap:8px}nav a{color:#fff;text-decoration:none;border:1px solid #ffffff44;background:#ffffff10;padding:8px 13px;border-radius:999px;font-size:14px}
+.hero{max-width:1180px;margin:44px auto 0}.eyebrow{display:inline-block;color:#ffdf8c;background:#ffffff15;border:1px solid #ffffff33;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:800;letter-spacing:1px}.hero h2{font-size:clamp(27px,5vw,48px);line-height:1.18;margin:17px 0 12px;max-width:850px}.hero p{max-width:760px;color:#e1edfc;font-size:17px;margin:0}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.btn{display:inline-block;border:0;border-radius:11px;padding:12px 18px;background:var(--gold);color:#18263c;font-weight:850;text-decoration:none;cursor:pointer;font:inherit}.btn.alt{background:#fff;color:var(--navy);font-weight:800}
+main{max-width:1180px;margin:30px auto;padding:0 18px}.section{margin:34px 0;scroll-margin-top:18px}.section>h2{font-size:26px;color:var(--navy);margin:0 0 14px}.sub{color:var(--muted);margin:-7px 0 16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:20px;box-shadow:0 7px 22px #102b5510}.card h3{color:var(--navy);margin:0 0 7px}.card p{margin:5px 0}.icon{font-size:25px}.pill{display:inline-block;background:#eaf2fc;color:#174b87;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800}.notice{border-left:4px solid var(--gold);background:#fff8e7;padding:13px 15px;border-radius:9px;color:#624a15}.leaders{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}.leader{background:linear-gradient(145deg,#fff,#f5f8fd);border:1px solid var(--line);border-radius:15px;padding:17px}.leader strong{display:block;color:var(--navy);font-size:17px}.leader span{color:var(--muted);font-size:13px}
+.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}label{display:block;font-size:14px;font-weight:750;margin:9px 0 5px}input,select,textarea{width:100%;padding:11px 12px;border:1px solid #cbd6e5;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:105px;resize:vertical}form .btn{margin-top:14px}.small{font-size:12px;color:var(--muted)}.loginbox{max-width:590px;margin:auto}.adminlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.adminlist span{background:#edf3fa;border:1px solid #dce6f1;padding:7px 11px;border-radius:999px;font-size:13px;font-weight:700;color:#173b68}
+footer{background:#06152d;color:#dbe7f6;padding:30px max(5vw,18px);margin-top:45px}footer .inner{max-width:1180px;margin:auto}footer strong{font-size:20px;color:#fff}footer a{color:#ffe19a}.footrow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:15px}
+.hidden{display:none!important}
+@media(max-width:560px){.top{align-items:flex-start;flex-wrap:wrap}.lang{margin-left:0}.crest{width:52px;height:52px}.hero{margin-top:32px}nav a{font-size:12px;padding:7px 10px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <div class="crest">🛡️</div>
+  <div class="brand">
+   <h1>TNMDPA</h1>
+   <div class="full">TAMIL NADU MOBILE DEALERS PROTECTION ASSOCIATION</div>
+   <p>தமிழ்நாடு மொபைல் டீலர்ஸ் பாதுகாப்பு சங்கம்</p>
+  </div>
+  <button class="lang" type="button" onclick="toggleLang()">தமிழ் / English</button>
+ </div>
+ <nav>
+  <a href="#home" data-ta="முகப்பு" data-en="Home">முகப்பு</a>
+  <a href="#about" data-ta="சங்க அறிமுகம்" data-en="About">சங்க அறிமுகம்</a>
+  <a href="#objectives" data-ta="நோக்கங்கள்" data-en="Objectives">நோக்கங்கள்</a>
+  <a href="#leadership" data-ta="நிர்வாகிகள்" data-en="Leadership">நிர்வாகிகள்</a>
+  <a href="#join" data-ta="உறுப்பினர் பதிவு" data-en="Membership">உறுப்பினர் பதிவு</a>
+  <a href="#complaint" data-ta="புகார் பதிவு" data-en="Complaints">புகார் பதிவு</a>
+  <a href="#announcements" data-ta="அறிவிப்புகள்" data-en="Announcements">அறிவிப்புகள்</a>
+  <a href="#login" data-ta="நிர்வாக உள்நுழைவு" data-en="Admin / Member Login">நிர்வாக உள்நுழைவு</a>
+  <a href="#contact" data-ta="தொடர்பு" data-en="Contact">தொடர்பு</a>
+ </nav>
+ <div class="hero" id="home">
+  <span class="eyebrow">UNITY • PROTECTION • TRUST</span>
+  <h2 data-ta="தமிழ்நாடு முழுவதும் மொபைல் டீலர்களின் ஒற்றுமை, உரிமை மற்றும் பாதுகாப்பிற்காக!" data-en="Together for the unity, rights and protection of mobile dealers across Tamil Nadu!">தமிழ்நாடு முழுவதும் மொபைல் டீலர்களின் ஒற்றுமை, உரிமை மற்றும் பாதுகாப்பிற்காக!</h2>
+  <p data-ta="மொபைல் வணிகத்தில் நம்பிக்கை, நேர்மை மற்றும் பாதுகாப்பை வளர்க்க அனைத்து மாவட்ட மொபைல் விற்பனையாளர்களும் ஒன்றிணைவோம்." data-en="Bringing mobile dealers from every district together to promote trust, fairness and safety in the mobile trade.">மொபைல் வணிகத்தில் நம்பிக்கை, நேர்மை மற்றும் பாதுகாப்பை வளர்க்க அனைத்து மாவட்ட மொபைல் விற்பனையாளர்களும் ஒன்றிணைவோம்.</p>
+  <div class="actions">
+   <a class="btn" href="#join" data-ta="உறுப்பினராக இணையுங்கள்" data-en="Become a Member">உறுப்பினராக இணையுங்கள்</a>
+   <a class="btn alt" href="#complaint" data-ta="புகார் பதிவு செய்யுங்கள்" data-en="Register a Complaint">புகார் பதிவு செய்யுங்கள்</a>
+  </div>
+ </div>
+</header>
+<main>
+ <section class="section" id="about">
+  <h2 data-ta="சங்கத்தின் அறிமுகம்" data-en="About the Association">சங்கத்தின் அறிமுகம்</h2>
+  <div class="card"><p data-ta="Tamil Nadu Mobile Dealers Protection Association (TNMDPA) என்பது தமிழ்நாடு முழுவதும் உள்ள மொபைல் விற்பனையாளர்களை ஒருங்கிணைத்து, அவர்களின் வணிக நலன், உரிமைகள் மற்றும் பாதுகாப்பை மேம்படுத்தும் நோக்கத்துடன் செயல்படும் சங்க அமைப்பாகும். உறுப்பினர்களிடையே ஒற்றுமையை வளர்த்து, வணிகத்தில் ஏற்படும் பிரச்சினைகளுக்கு வழிகாட்டுதல் மற்றும் ஆதரவு வழங்குவது இதன் நோக்கமாகும்." data-en="Tamil Nadu Mobile Dealers Protection Association (TNMDPA) brings mobile dealers across Tamil Nadu together to promote business welfare, rights and protection. It aims to strengthen unity and coordinate guidance and support when business issues arise.">Tamil Nadu Mobile Dealers Protection Association (TNMDPA) என்பது தமிழ்நாடு முழுவதும் உள்ள மொபைல் விற்பனையாளர்களை ஒருங்கிணைத்து, அவர்களின் வணிக நலன், உரிமைகள் மற்றும் பாதுகாப்பை மேம்படுத்தும் நோக்கத்துடன் செயல்படும் சங்க அமைப்பாகும். உறுப்பினர்களிடையே ஒற்றுமையை வளர்த்து, வணிகத்தில் ஏற்படும் பிரச்சினைகளுக்கு வழிகாட்டுதல் மற்றும் ஆதரவு வழங்குவது இதன் நோக்கமாகும்.</p></div>
+ </section>
+ <section class="section" id="objectives">
+  <h2 data-ta="எங்கள் முக்கிய நோக்கங்கள்" data-en="Our Main Objectives">எங்கள் முக்கிய நோக்கங்கள்</h2>
+  <div class="grid">
+   <article class="card"><div class="icon">🤝</div><h3 data-ta="மாநில அளவிலான ஒற்றுமை" data-en="Statewide Unity">மாநில அளவிலான ஒற்றுமை</h3><p data-ta="தமிழ்நாட்டின் அனைத்து மாவட்ட மொபைல் டீலர்களையும் ஒரே அமைப்பின் கீழ் ஒருங்கிணைத்தல்." data-en="Unite mobile dealers from every district of Tamil Nadu under one association.">தமிழ்நாட்டின் அனைத்து மாவட்ட மொபைல் டீலர்களையும் ஒரே அமைப்பின் கீழ் ஒருங்கிணைத்தல்.</p></article>
+   <article class="card"><div class="icon">🛡️</div><h3 data-ta="வணிக மோசடி தடுப்பு" data-en="Fraud Prevention">வணிக மோசடி தடுப்பு</h3><p data-ta="பணம் மற்றும் பொருள் பரிவர்த்தனை மோசடிகள் குறித்து விழிப்புணர்வு ஏற்படுத்தி, பாதிக்கப்பட்ட உறுப்பினர்களுக்கு ஆதரவு ஒருங்கிணைத்தல்." data-en="Raise awareness about payment and product fraud and coordinate support for affected members.">பணம் மற்றும் பொருள் பரிவர்த்தனை மோசடிகள் குறித்து விழிப்புணர்வு ஏற்படுத்தி, பாதிக்கப்பட்ட உறுப்பினர்களுக்கு ஆதரவு ஒருங்கிணைத்தல்.</p></article>
+   <article class="card"><div class="icon">⚖️</div><h3 data-ta="உரிமைகள் மற்றும் சட்ட வழிகாட்டுதல்" data-en="Rights and Legal Guidance">உரிமைகள் மற்றும் சட்ட வழிகாட்டுதல்</h3><p data-ta="வணிகர்களின் உரிமைகள் மற்றும் நலன்களை பாதுகாக்க வழிகாட்டுதல், தேவையானபோது வழக்கறிஞர் ஆலோசனை பெற உதவுதல்." data-en="Support dealers' rights and welfare, including access to lawyer consultation when needed.">வணிகர்களின் உரிமைகள் மற்றும் நலன்களை பாதுகாக்க வழிகாட்டுதல், தேவையானபோது வழக்கறிஞர் ஆலோசனை பெற உதவுதல்.</p></article>
+   <article class="card"><div class="icon">📣</div><h3 data-ta="உறுப்பினர் உதவி" data-en="Member Support">உறுப்பினர் உதவி</h3><p data-ta="பிரச்சினைகளை உரிய நிர்வாகிகளிடம் கொண்டு சென்று தீர்வுக்கான ஒருங்கிணைப்பை ஏற்படுத்துதல்." data-en="Escalate issues to the appropriate association representatives and coordinate assistance.">பிரச்சினைகளை உரிய நிர்வாகிகளிடம் கொண்டு சென்று தீர்வுக்கான ஒருங்கிணைப்பை ஏற்படுத்துதல்.</p></article>
+  </div>
+ </section>
+ <section class="section" id="leadership">
+  <h2 data-ta="நிர்வாகக் குழு" data-en="Office Bearers">நிர்வாகக் குழு</h2>
+  <div class="leaders">
+   <div class="leader"><span data-ta="தலைவர்" data-en="President">தலைவர்</span><strong>AR. யாசர் அரபாத்</strong></div>
+   <div class="leader"><span data-ta="துணைத் தலைவர்" data-en="Vice President">துணைத் தலைவர்</span><strong>S. முஜிபுர் ரஹ்மான்</strong></div>
+   <div class="leader"><span data-ta="செயலாளர்" data-en="Secretary">செயலாளர்</span><strong>A. பாஸ்கர்</strong></div>
+   <div class="leader"><span data-ta="துணைச் செயலாளர்" data-en="Joint / Deputy Secretary">துணைச் செயலாளர்</span><strong>K. கணேசன்</strong></div>
+   <div class="leader"><span data-ta="பொருளாளர்" data-en="Treasurer">பொருளாளர்</span><strong>S. பாபு</strong></div>
+   <div class="leader"><span data-ta="துணைப் பொருளாளர்" data-en="Deputy Treasurer">துணைப் பொருளாளர்</span><strong>S. முகம்மது முஸ்தபா</strong></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+   <h3 data-ta="செயற்குழு உறுப்பினர்கள்" data-en="Executive Committee Members">செயற்குழு உறுப்பினர்கள்</h3>
+   <div class="leaders">
+    <div class="leader"><span data-ta="செயற்குழு உறுப்பினர் 1" data-en="Executive Committee Member 1">செயற்குழு உறுப்பினர் 1</span><strong>மணிகண்டன் Mathavi</strong></div>
+    <div class="leader"><span data-ta="செயற்குழு உறுப்பினர் 2" data-en="Executive Committee Member 2">செயற்குழு உறுப்பினர் 2</span><strong>மணி Ms</strong></div>
+   </div>
+   <p class="small" data-ta="நிர்வாகக் குழு மற்றும் செயற்குழு விவரங்கள் சங்க நிர்வாகம் வழங்கிய தகவலின்படி புதுப்பிக்கப்பட்டுள்ளன." data-en="Office bearer and executive committee details are updated based on information supplied by the association.">நிர்வாகக் குழு மற்றும் செயற்குழு விவரங்கள் சங்க நிர்வாகம் வழங்கிய தகவலின்படி புதுப்பிக்கப்பட்டுள்ளன.</p>
+  </div>
+ </section>
+ <section class="section" id="join">
+  <h2 data-ta="உறுப்பினர் பதிவு" data-en="Member Registration">உறுப்பினர் பதிவு</h2><p class="sub" data-ta="சங்கத்தில் இணைய விரும்பும் மொபைல் கடை உரிமையாளர்கள் கீழே உள்ள விவரங்களை நிரப்பலாம்." data-en="Mobile shop owners who wish to join the association can fill in the details below.">சங்கத்தில் இணைய விரும்பும் மொபைல் கடை உரிமையாளர்கள் கீழே உள்ள விவரங்களை நிரப்பலாம்.</p>
+  <div class="card"><form onsubmit="demoSubmit(event,'memberMsg')">
+   <div class="formgrid">
+    <div><label data-ta="கடை / நிறுவனப் பெயர்" data-en="Shop / Business Name">கடை / நிறுவனப் பெயர்</label><input required placeholder="Shop name"></div>
+    <div><label data-ta="உரிமையாளர் பெயர்" data-en="Owner Name">உரிமையாளர் பெயர்</label><input required></div>
+    <div><label data-ta="மொபைல் எண்" data-en="Mobile Number">மொபைல் எண்</label><input required inputmode="numeric" pattern="[0-9]{10}" maxlength="10"></div>
+    <div><label data-ta="மாவட்டம்" data-en="District">மாவட்டம்</label><input required></div>
+    <div><label data-ta="நகரம் / பகுதி" data-en="Town / Area">நகரம் / பகுதி</label><input required></div>
+    <div><label data-ta="மின்னஞ்சல் (விருப்பம்)" data-en="Email (Optional)">மின்னஞ்சல் (விருப்பம்)</label><input type="email"></div>
+   </div>
+   <label data-ta="கடை முகவரி" data-en="Shop Address">கடை முகவரி</label><textarea required></textarea>
+   <button class="btn" type="submit" data-ta="WhatsApp மூலம் விண்ணப்பத்தை அனுப்புக" data-en="Send Application via WhatsApp">WhatsApp மூலம் விண்ணப்பத்தை அனுப்புக</button>
+   <p id="memberMsg" class="small">சமர்ப்பித்தவுடன் உங்கள் WhatsApp திறக்கும். அனுப்புவதற்கு முன் விவரங்களைச் சரிபார்க்கவும்.</p>
+  </form></div>
+ </section>
+ <section class="section" id="complaint">
+  <h2 data-ta="உறுப்பினர் புகார் பதிவு" data-en="Member Complaint Registration">உறுப்பினர் புகார் பதிவு</h2>
+  <div class="card"><form onsubmit="demoSubmit(event,'complaintMsg')">
+   <div class="formgrid">
+    <div><label data-ta="உங்கள் பெயர்" data-en="Your Name">உங்கள் பெயர்</label><input required></div>
+    <div><label data-ta="உறுப்பினர் / மொபைல் எண்" data-en="Member / Mobile Number">உறுப்பினர் / மொபைல் எண்</label><input required inputmode="numeric" maxlength="10"></div>
+    <div><label data-ta="எதிர் தரப்பின் பெயர் / கடை" data-en="Other Party / Shop">எதிர் தரப்பின் பெயர் / கடை</label><input required></div>
+    <div><label data-ta="சம்பவ தேதி" data-en="Incident Date">சம்பவ தேதி</label><input type="date" required></div>
+   </div>
+   <label data-ta="புகார் விவரம்" data-en="Complaint Details">புகார் விவரம்</label><textarea required></textarea>
+   <label data-ta="ஆதாரங்கள் / ஆவணங்கள் பற்றிய குறிப்பு (விருப்பம்)" data-en="Evidence / Document Notes (Optional)">ஆதாரங்கள் / ஆவணங்கள் பற்றிய குறிப்பு (விருப்பம்)</label><textarea></textarea>
+   <button class="btn" type="submit" data-ta="WhatsApp மூலம் புகாரை அனுப்புக" data-en="Send Complaint via WhatsApp">WhatsApp மூலம் புகாரை அனுப்புக</button>
+   <p id="complaintMsg" class="small">சமர்ப்பித்தவுடன் உங்கள் WhatsApp திறக்கும். புகார் விவரங்களை அனுப்புவதற்கு முன் சரிபார்க்கவும்.</p>
+  </form></div>
+ </section>
+ <section class="section" id="announcements">
+  <h2 data-ta="சங்க அறிவிப்புகள்" data-en="Association Announcements">சங்க அறிவிப்புகள்</h2>
+  <div class="card"><span class="pill" data-ta="அறிவிப்பு பகுதி" data-en="Announcement Area">அறிவிப்பு பகுதி</span><p data-ta="சங்கக் கூட்டங்கள், உறுப்பினர் தகவல்கள், மாவட்ட வாரியான அறிவிப்புகள் மற்றும் முக்கிய செய்திகளை இங்கு வெளியிடலாம்." data-en="Association meetings, member updates, district notices and important news can be published here.">சங்கக் கூட்டங்கள், உறுப்பினர் தகவல்கள், மாவட்ட வாரியான அறிவிப்புகள் மற்றும் முக்கிய செய்திகளை இங்கு வெளியிடலாம்.</p></div>
+ </section>
+ <section class="section" id="login">
+  <h2 data-ta="பாதுகாப்பான நிர்வாகி / உறுப்பினர் உள்நுழைவு" data-en="Secure Admin / Member Login">பாதுகாப்பான நிர்வாகி / உறுப்பினர் உள்நுழைவு</h2>
+  <div class="card loginbox">
+   <div class="notice" data-ta="பாதுகாப்பு குறிப்பு: இந்தக் கோப்பு இணையதளத்தின் முன்பக்க மாதிரி மட்டுமே. உண்மையான OTP, கடவுச்சொல் பாதுகாப்பு, நிர்வாக அனுமதி, உறுப்பினர் தரவுத்தளம் மற்றும் புகார் நிலை கண்காணிப்புக்கு பாதுகாப்பான Server, Database மற்றும் OTP சேவை கட்டாயம்." data-en="Security note: This file is a front-end prototype only. Real OTP, password security, admin permissions, member database and complaint tracking require a secure server, database and OTP provider.">பாதுகாப்பு குறிப்பு: இந்தக் கோப்பு இணையதளத்தின் முன்பக்க மாதிரி மட்டுமே. உண்மையான OTP, கடவுச்சொல் பாதுகாப்பு, நிர்வாக அனுமதி, உறுப்பினர் தரவுத்தளம் மற்றும் புகார் நிலை கண்காணிப்புக்கு பாதுகாப்பான Server, Database மற்றும் OTP சேவை கட்டாயம்.</div>
+   <form onsubmit="loginDemo(event)">
+    <label data-ta="உள்நுழைவு வகை" data-en="Login Type">உள்நுழைவு வகை</label>
+    <select><option>Member / உறுப்பினர்</option><option>Super Admin / முதன்மை நிர்வாகி</option><option>President / தலைவர்</option><option>Vice President / துணைத் தலைவர்</option><option>Treasurer / பொருளாளர்</option><option>District Admin / மாவட்ட நிர்வாகி</option></select>
+    <label data-ta="பதிவு செய்யப்பட்ட மொபைல் எண்" data-en="Registered Mobile Number">பதிவு செய்யப்பட்ட மொபைல் எண்</label>
+    <input id="loginPhone" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+    <button class="btn" type="submit" data-ta="OTP பெறுக (மாதிரி)" data-en="Get OTP (Demo)">OTP பெறுக (மாதிரி)</button>
+    <p id="loginMsg" class="small"></p>
+   </form>
+  </div>
+ </section>
+ <section class="section" id="contact">
+  <h2 data-ta="தொடர்பு கொள்ள" data-en="Contact the Association">தொடர்பு கொள்ள</h2>
+  <div class="grid">
+   <div class="card"><h3>TNMDPA</h3><p><strong>Tamil Nadu Mobile Dealers Protection Association</strong></p><p>தமிழ்நாடு மொபைல் டீலர்ஸ் பாதுகாப்பு சங்கம்</p></div>
+   <div class="card"><h3 data-ta="முதன்மை நிர்வாகி தொடர்பு" data-en="Main Admin Contact">முதன்மை நிர்வாகி தொடர்பு</h3><p><a href="tel:+919976897353">+91 99768 97353</a></p><p class="small" data-ta="முதன்மை நிர்வாக தொடர்பு எண்" data-en="Main administration contact number">முதன்மை நிர்வாக தொடர்பு எண்</p></div>
+   <div class="card"><h3 data-ta="மின்னஞ்சல்" data-en="Email">மின்னஞ்சல்</h3><p><a href="mailto:Kbkugi002@gmail.com">Kbkugi002@gmail.com</a></p></div>
+  </div>
+ </section>
+</main>
+<footer><div class="inner"><div class="footrow"><div><strong>TNMDPA</strong><p><b>TAMIL NADU MOBILE DEALERS PROTECTION ASSOCIATION</b><br>தமிழ்நாடு மொபைல் டீலர்ஸ் பாதுகாப்பு சங்கம்</p></div><div><p>Unity • Protection • Trust</p><p><a href="tel:+919976897353">+91 99768 97353</a></p></div></div><hr style="border:0;border-top:1px solid #ffffff25"><p class="small" style="color:#b9c9df">© TNMDPA. Website prototype. Production launch requires verified association details, secure backend, privacy policy and authorized administrator setup.</p></div></footer>
+<script>
+let english=false;
+function toggleLang(){english=!english;document.documentElement.lang=english?'en':'ta';document.querySelectorAll('[data-ta]').forEach(el=>{if(el.dataset.en!==undefined)el.textContent=english?el.dataset.en:el.dataset.ta;});}
+function demoSubmit(e,id){
+ e.preventDefault();
+ const form=e.target;
+ const values=[...form.querySelectorAll('input,textarea,select')].map(el=>el.value.trim()).filter(Boolean);
+ const heading=id==='memberMsg'?'TNMDPA உறுப்பினர் விண்ணப்பம்':'TNMDPA புகார் பதிவு';
+ const message=heading+'\\n\\n'+values.join('\\n');
+ const url='https://wa.me/919976897353?text='+encodeURIComponent(message);
+ window.open(url,'_blank','noopener');
+ document.getElementById(id).textContent='WhatsApp திறக்கப்படுகிறது. அங்கு Send அழுத்தினால் மட்டுமே உங்கள் விண்ணப்பம் சங்கத்தைச் சென்றடையும்.';
+}
+function loginDemo(e){e.preventDefault();document.getElementById('loginMsg').textContent='நிர்வாக Login மற்றும் உறுப்பினர் தனிப்பட்ட கணக்கு வசதி பாதுகாப்பான Server, Database, OTP அமைப்பு இணைத்த பிறகு செயல்படுத்தப்படும். இப்போது நிர்வாக அணுகல் செயல்படுத்தப்படவில்லை.';}
+</script>
+</body></html>
